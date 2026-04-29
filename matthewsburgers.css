@@ -1,0 +1,50 @@
+/* MAIN HEADING */
+h1 {
+    font-family: Arial, sans-serif;
+    font-size: 48px;
+    color: #0A2A43;
+    font-weight: bold;
+}
+
+/* SUB HEADING */
+h2 {
+    font-family: Arial, sans-serif;
+    font-size: 28px;
+    color: #0A2A43;
+}
+
+/* MENU LIST */
+ul {
+    list-style-type: square;
+}
+
+li {
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+}
+
+/* TABLE STYLING */
+table {
+    width: 80%;
+    margin: 12px auto;
+    border: 1px solid black;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+th, td {
+    border: 1px solid black;
+    font-family: Arial, sans-serif;
+    font-size: 12pt;
+    line-height: 1.125em;
+    padding: 4px 0;
+}
+
+/* HOVER EFFECT (PSEUDO-SELECTOR) */
+tr:hover {
+    background-color: #CFEFFF;
+}
+
+body {
+    background-color: #CFEFFF;
+}
